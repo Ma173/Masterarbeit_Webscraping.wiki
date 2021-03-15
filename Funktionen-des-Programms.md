@@ -1,4 +1,4 @@
-## `getSingleWebsiteData (url)`
+### `getSingleWebsiteData (url)`
 * **Übergabeparameter**: Website-URL als String(z.B. "https://www.google.de") 
 * **Rückgabewert:** String des HTML-Inhalts
 
